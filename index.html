@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoMarina</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+  <style>
+    :root {
+      --verde-petroleo: #0b7a67;
+      --verde-medio: #3ca386;
+      --verde-claro: #c9e4d8;
+      --menta-fondo: #e2f1ea;
+      --texto: #0a2e26;
+    }
+
+
+
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--menta-fondo);
+      color: var(--texto);
+      margin: 0;
+      padding: 0;
+    }
+
+
+
+
+    header {
+      background-color: var(--menta-fondo);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+
+
+
+    header img {
+      height: 40px;
+    }
+
+
+
+
+    nav a {
+      color: var(--texto);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+
+
+
+    nav a:hover {
+      color: var(--verde-petroleo);
+    }
+
+
+
+
+    .btn-reserva {
+      background-color: var(--verde-petroleo);
+      color: #fff !important;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+
+
+
+    .btn-reserva:hover {
+      background-color: var(--verde-medio);
+    }
+
+
+
+
+    /* Hero section */
+    .hero {
+      background: linear-gradient(rgba(11, 122, 103, 0.5), rgba(11, 122, 103, 0.5)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80') center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+
+
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+
+
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 15px;
+    }
+
+
+
+
+    .btn-hero {
+      background-color: var(--verde-petroleo);
+      border: none;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-top: 20px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+
+
+
+    .btn-hero:hover {
+      background-color: var(--verde-medio);
+    }
+
+
+
+
+    /* Secciones */
+    section {
+      padding: 80px 20px;
+    }
+
+
+
+
+    .sobre {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+
+
+
+
+    .sobre-texto {
+      flex: 1 1 400px;
+      max-width: 500px;
+    }
+
+
+
+
+    .sobre img {
+      border-radius: 12px;
+      width: 380px;
+      height: auto;
+    }
+
+
+
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: var(--verde-petroleo);
+      margin-bottom: 20px;
+    }
+
+
+
+
+    /* Experiencias */
+    .experiencias {
+      background-color: var(--verde-claro);
+      text-align: center;
+    }
+
+
+
+
+    .card img {
+      border-radius: 8px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+
+
+
+    .card {
+      border: none;
+      background-color: transparent;
+    }
+
+
+
+
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      margin-top: 10px;
+      color: var(--texto);
+    }
+
+
+
+
+    /* Nueva sección: Únete */
+    .unete {
+      text-align: center;
+      background-color: var(--menta-fondo);
+    }
+
+
+
+
+    .unete p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+    }
+
+
+
+
+    .unete input {
+      padding: 10px 15px;
+      width: 280px;
+      border: 2px solid var(--verde-petroleo);
+      border-radius: 6px;
+      outline: none;
+    }
+
+
+
+
+    .unete button {
+      background-color: var(--verde-petroleo);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-left: 10px;
+      transition: 0.3s;
+    }
+
+
+
+
+    .unete button:hover {
+      background-color: var(--verde-medio);
+    }
+
+
+
+
+    footer {
+      background-color: var(--verde-petroleo);
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+    }
+  </style>
+</head>
+
+
+
+
+<body>
+ 
+  <!-- NAVBAR -->
+  <header>
+    <img src="ecom.png" width="50" height="90" alt="EcoMarina Logo" />
+    <nav>
+      <a href="https://www.canva.com/design/DAG37hiL3Ac/7ON5wpAlgVXTLcaOp27_dA/edit?utm_content=DAG37hiL3Ac&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Info+</a>
+      <a href="galeria.html">Galería</a>
+      <a href="blog.html">Blog</a>
+      <a href="https://www.instagram.com/eco.marinapd3/?igsh=MTJiMXYweGdsb2N4dg%3D%3D#" target="_blank">Contacto</a>
+      <a href="#" class="btn-reserva">Reserva</a>
+    </nav>
+  </header>
+
+
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>EcoMarina</h1>
+    <p>Explora, Conserva y Disfruta</p>
+    <a href="#experiencias" class="btn-hero">Conoce nuestras experiencias</a>
+  </section>
+
+
+
+
+  <!-- SOBRE ECOMARINA -->
+  <section class="sobre">
+    <div class="sobre-texto">
+      <h2>Sobre EcoMarina</h2>
+      <p>
+        Somos una empresa dedicada a promover el turismo sostenible en ecosistemas marinos,
+        combinando la conservación de la vida submarina con actividades recreativas
+        que respetan el entorno.
+      </p>
+      <p>Buscamos conservar y usar de forma sostenible los océanos, mares y recursos marinos así como reducir la contaminación, proteger los ecosistemas marinos, frenar la pesca excesiva y apoyar a los países en desarrollo en el uso sostenible de estos recursos. </p>
+    </div>
+    <img src="https://statics.cedscdn.it/photos/MED_LOW/68/38/8166838_07141149_f9f73ae5944618ed78ff428a26f3508d.jpg" alt="Cuidado marino" />
+  </section>
+
+
+
+
+  <!-- EXPERIENCIAS -->
+  <section class="experiencias">
+    <h2>Experiencias</h2>
+    <div id="#experiencias">
+    <div class="container mt-4">
+      <div class="row justify-content-center g-4">
+
+
+
+
+        <div class="col-md-3">
+          <div class="card">
+            <img src="" alt="Snorkel" />
+            <h5 class="card-title">Snorkel</h5>
+            <p></p>
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-3">
+          <div class="card">
+            <img src="" alt="Buceo" />
+            <h5 class="card-title">Buceo</h5>
+            <p></p>
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-3">
+          <div class="card">
+            <img src="" alt="Senderismo submarino" />
+            <h5 class="card-title">Senderismo submarino</h5>
+            <p></p>
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-3">
+          <div class="card">
+            <img src="" alt="Limpieza de playa" />
+            <h5 class="card-title">Limpiezas de playa</h5>
+            <p></p>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- NUEVA SECCIÓN: ÚNETE A NUESTRA MISIÓN -->
+  <section class="unete">
+    <h2>Únete a nuestra misión</h2>
+    <p>Proteger la vida submarina requiere el esfuerzo conjunto de todos los actores, y EcoMarina es un ejemplo de cómo el turismo sostenible puede contribuir significativamente a este objetivo global.</p>
+    <form class="d-flex justify-content-center">
+      <input type="email" placeholder="Tu correo electrónico" required />
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 EcoMarina — Turismo sostenible y conservación marina
+  </footer>
+</body>
+</html>
